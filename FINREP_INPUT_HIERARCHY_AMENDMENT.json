@@ -1,0 +1,135 @@
+{
+  "version": "v9.7.0",
+  "source_amendment": "finrep_input_20261114T122859725000Z.json",
+  "source_amendment_sha256": "36c5ca3beb28993ce31cfa11e07eb19063104832cd626a9d70c087d0af6ca69a",
+  "hierarchy": "TYP_INSTRMNT_HIER_FINREP_INPUT",
+  "hierarchies_added": 1,
+  "nodes_added": 15,
+  "generated_id_range": [
+    58366,
+    58380
+  ],
+  "planned_edges": [
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_031"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_51"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_71"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_80"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_090"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_114"
+    ],
+    [
+      "TYP_INSTRMNT_147",
+      "TYP_INSTRMNT_141"
+    ],
+    [
+      "TYP_INSTRMNT_031",
+      "TYP_INSTRMNT_1201"
+    ],
+    [
+      "TYP_INSTRMNT_031",
+      "TYP_INSTRMNT_1202"
+    ],
+    [
+      "TYP_INSTRMNT_031",
+      "TYP_INSTRMNT_30"
+    ],
+    [
+      "TYP_INSTRMNT_031",
+      "TYP_INSTRMNT_31"
+    ],
+    [
+      "TYP_INSTRMNT_141",
+      "TYP_INSTRMNT_120"
+    ],
+    [
+      "TYP_INSTRMNT_141",
+      "TYP_INSTRMNT_130"
+    ],
+    [
+      "TYP_INSTRMNT_141",
+      "TYP_INSTRMNT_140"
+    ]
+  ],
+  "reversed_nodes": [
+    {
+      "before": {
+        "ID": "54495",
+        "MAINTENANCE_AGENCY_ID": "BIRD",
+        "MEMBER_HIERARCHY_ID": "TYP_INSTRMNT_HIER_61",
+        "MEMBER_ID": "TYP_INSTRMNT_114",
+        "LEVEL_NUMBER": "3",
+        "PARENT_MEMBER_ID": "TYP_INSTRMNT_1022",
+        "COMPARATOR": "",
+        "OPERATOR": "+",
+        "VALID_FROM": "2026-03-01",
+        "VALID_TO": "9999-12-31"
+      },
+      "after": {
+        "ID": "54495",
+        "MAINTENANCE_AGENCY_ID": "BIRD",
+        "MEMBER_HIERARCHY_ID": "TYP_INSTRMNT_HIER_61",
+        "MEMBER_ID": "TYP_INSTRMNT_114",
+        "LEVEL_NUMBER": "2",
+        "PARENT_MEMBER_ID": "TYP_INSTRMNT_-1",
+        "COMPARATOR": "=",
+        "OPERATOR": "+",
+        "VALID_FROM": "2026-03-01",
+        "VALID_TO": "9999-12-31"
+      }
+    },
+    {
+      "before": {
+        "ID": "54494",
+        "MAINTENANCE_AGENCY_ID": "BIRD",
+        "MEMBER_HIERARCHY_ID": "TYP_INSTRMNT_HIER_61",
+        "MEMBER_ID": "TYP_INSTRMNT_1022",
+        "LEVEL_NUMBER": "2",
+        "PARENT_MEMBER_ID": "TYP_INSTRMNT_-1",
+        "COMPARATOR": "=",
+        "OPERATOR": "+",
+        "VALID_FROM": "2026-03-01",
+        "VALID_TO": "9999-12-31"
+      },
+      "after": {
+        "ID": "54494",
+        "MAINTENANCE_AGENCY_ID": "BIRD",
+        "MEMBER_HIERARCHY_ID": "TYP_INSTRMNT_HIER_61",
+        "MEMBER_ID": "TYP_INSTRMNT_1022",
+        "LEVEL_NUMBER": "3",
+        "PARENT_MEMBER_ID": "TYP_INSTRMNT_114",
+        "COMPARATOR": "",
+        "OPERATOR": "+",
+        "VALID_FROM": "2026-03-01",
+        "VALID_TO": "9999-12-31"
+      }
+    }
+  ],
+  "files": {
+    "artefacts/smcubes_artefacts/member_hierarchy.csv": {
+      "rows": 165,
+      "sha256": "8329cfaeff3114b40c2f223b019cbcfdef658dcf5057e9c85c14ee413857193d"
+    },
+    "artefacts/smcubes_artefacts/member_hierarchy_node.csv": {
+      "rows": 4156,
+      "sha256": "a7147dc385023257a99c8b5358f9031a3afbf070ed3b427f8ae0b7fbe8459a39"
+    }
+  },
+  "limitation": "Reverse-repurchase input mapping remains unresolved, as recorded in the original amendment."
+}

@@ -1,0 +1,61 @@
+{
+  "changes": [
+    "Local module paths replaced with repository-relative paths.",
+    "Dependencies select private repositories at the coordinated publication tag.",
+    "Module versions, CSV content, source code, compiled payloads and source provenance preserved.",
+    "Republished as v0.9.3: dependencies select v0.9.3. The module identity and repository name are unchanged. Module content versions unchanged.",
+    "Republished as v0.9.4: the module content version became v0.9.4 (previously v0.9.3); every dependency requires and selects v0.9.4.",
+    "Republished as v0.9.6: the module content version became v0.9.6 (previously v0.9.4); every dependency requires and selects v0.9.6.",
+    "Republished as v0.9.7: the module content version became v0.9.7 (previously v0.9.6); every dependency requires and selects v0.9.7. Content unchanged; v0.9.7 adds COREP C 07.00.a modules to the release.",
+    "Republished as v0.9.8: the module content version became v0.9.8 (previously v0.9.7); every dependency requires and selects v0.9.8. Content unchanged; v0.9.8 adds the collateral role type to the C 07.00.a input and join.",
+    "Republished on FreeBIRDHub as v0.9.8 from BIRD-Software-Solutions freebird.reference-definition-extensions.shared v0.9.8 (518acf9403bfdb87ce71104c1c2d7f2d59616157): content unchanged; release repository URLs point at FreeBIRDHub and every dependency is pinned to its FreeBIRDHub v0.9.8 commit.",
+    "Republished as v0.9.9 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.9 commit. v0.9.9 turns round the item links that put the output item in SOURCE: every cube_structure_item_link now runs from an item of its cube link's source cube (SOURCE) to an item of its destination cube (DESTINATION), the cube link's own data-flow direction.",
+    "Republished as v0.9.10 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.10 commit. v0.9.10 stores each routine's Python in ROUTINE.ALGORITHM, as for a logical transformation rule, and its readable label in DESCRIPTION.",
+    "Republished as v0.9.11 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.11 commit. v0.9.11 types every logical transformation rule GEN, as the ECB does for a rule that generates a cube; BirdBench reads what a rule does from its ALGORITHM.",
+    "Republished as v0.9.12 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.12 commit. v0.9.12 removes the report-wide union helpers from FINREP and COREP: their cells filter each product table directly, so nothing read the union.",
+    "Republished as v0.9.13 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.13 commit. v0.9.13 types every routine GEN or DER, the ECB's types for the step a routine serves, instead of HELPER or VALUE, which said how BIRD-EX ran it.",
+    "Republished as v0.9.14 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.14 commit. v0.9.14 names F 04.01 and F 05.01 as the ECB's BIRD export does: template cube F_04.01_OL, data point cubes by their place in the template (F_04.01_R0060_C0010_OL), items <cube>__<variable>, links <destination>__<source>__<slice>, and the ECB's table, header and cell ids.",
+    "Republished as v0.9.15 (2026-12-02): content unchanged; every dependency is pinned to its FreeBIRDHub v0.9.15 commit. v0.9.15 gives every input layer cube the id the ECB's BIRD export gives it, with the _EIL suffix (INSTRMNT_RL_EIL), and its structure items <cube>__<code> (INSTRMNT_RL_EIL__GRSS_CRRYNG_AMNT); the cube links, item links, rules and routines that name them follow. Python names the Django model (INSTRMNT_RL) and is unchanged.",
+    "Republished as v0.9.26 (2026-12-15): MAINTENANCE_AGENCY_ID is FREEBIRD on every row of member_hierarchy.csv, member_hierarchy_node.csv, subdomain.csv, subdomain_enumeration.csv (24567 rows changed). Payload checksums follow the files. 1 changed modules it depends on are pinned to their v0.9.26 commits. Every other dependency is unchanged. v0.9.26 sets MAINTENANCE_AGENCY_ID on every row: EBA in the non-reference modules (freebird.non-reference-definitions.finrep, freebird.non-reference-definition-extensions.finrep), FREEBIRD in every other module. maintenance_agency.csv defines FREEBIRD where a module that is not non-reference has the file and drops the agencies no row names any more (BIRD, ECB, ECB6, REF, LOCAL_C07_AUTHOR, LOCAL_C91_AUTHOR, LOCAL_C91_SOURCE); USER stays for content authored in SMCubes Studio. Only that column changes; ids, cells and figures are unchanged.",
+    "Republished as v1.0.0 (2026-12-22): Content unchanged. 1 dependencies are pinned to their v1.0.0 commits. v1.0.0 publishes every module in the dependency closure of freebird.report-release.corep_finrep and freebird.workspace.finrep-all at one version. The 8 shared base modules the two roots held at different releases (v0.9.26 and v0.9.15) are unified on the v0.9.26 state, and the finrep-all modules take its MAINTENANCE_AGENCY_ID convention so that no row names an agency the shared definitions no longer define. No identifier, cell or figure changes.",
+    "Republished as v1.2.1 (2026-12-23). v1.2.1 publishes every active FreeBIRDHub module at one version, each pinning its dependencies to their v1.2.1 commits, and adds the Apache License 2.0 to every repository as LICENSE. Content changes: the copyright and EPL-2.0 header comment is removed from the 51 Python files of freebird.generated-python.derivations and from the short-position derivation in freebird.manual-derivation-extensions.finrep and its copy in freebird.manual-derivation-extensions.f-04-01-f-05-01; and freebird.transformations.f-05-01 drops F 05.01's two TYP_INSTRMNT_147 stub rules on TYP_FNNCL_ASST_INSTRMNT_ANNX_V with their 2 cube links, 8 cube structure item links and 8 value routines. No other artefact changes."
+  ],
+  "module_id": "freebird.reference-definition-extensions.shared",
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "45362e0816bc81e56cfec3ea371de1212bbace5c",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.reference-definition-extensions.shared"
+  },
+  "preserved_payload_sha256": {
+    "artefacts/smcubes_artefacts/member_hierarchy.csv": "9a6cfb28d4d637528522910d7e1cd8984b7c2be1c74db23e53f7347af37cc115",
+    "artefacts/smcubes_artefacts/member_hierarchy_node.csv": "07d46046e966fac0c34bbbe3a10ea140bcbe881c8a507d1c2465278f7dd17cf3",
+    "artefacts/smcubes_artefacts/subdomain.csv": "cb87ba397cfde51fda88de937d5fe4de240acbb821e2c758b8d553e4a9ebc171",
+    "artefacts/smcubes_artefacts/subdomain_enumeration.csv": "bdc98de08b8ba532204d775edc3172ab74aac1996f7bf84d547d0ddca20c5bcb"
+  },
+  "publication_release": "v1.2.1",
+  "schema_version": 1,
+  "source_files_sha256": {
+    ".gitignore": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672",
+    "BIRD_6_8_HEADER_MIGRATION.json": "950e3a09bcb6c7afeba2b1b58fff75a31d1b9b6514cb3363c5a9440e6802f8e0",
+    "ECB_DEPENDENCY_AUDIT.json": "372902330816c2303fd7fb7110eacbe2ecda18bf5412108dc6796693990884d7",
+    "ECB_DEPENDENCY_AUDIT.md": "db6f4683b1aad72a0e39b1d3bf6047183ba8d694e2f5275e5f3dcabc34a5c82a",
+    "FINREP_INPUT_HIERARCHY_AMENDMENT.json": "ec1e951ed7e1d6321c86e92f7a173a077478f30641d569ab9559948a01a82ca3",
+    "FREEBIRDHUB_COPY.json": "ab1bea4809b1f1ad7abed81d17f3ca60e8a1109e5c39c1f46bec66f95d25a327",
+    "FREEBIRDHUB_V0_9_0_COPY.json": "4304aed5086b8323c92f5b50448587b2674021327f66737bd5e1a1d37f22886b",
+    "FREEBIRDHUB_V0_9_1_COPY.json": "9792e1d948fcf6c0ba48409baa8f748783fea12b78c451cd95a5c01b8c9e1e28",
+    "FREEBIRDHUB_V0_9_2_RELEASE.json": "2254bff9938959753baa7c4236c8da5dcde0baa620f5affd77436496be344d42",
+    "FREEBIRDHUB_V0_9_3_RELEASE.json": "5ef3550c4480673e46860cc7885ea37de6689e7844c866cbf28b67951034cd72",
+    "RBIRDWATCHER_COPY.json": "ab98c76286fea7d8fb485618f076b712784e5306bdeaf39668aa0cf1a255a2d4",
+    "README.md": "face16654b148639c3c2613f4de9817df586667828f15af4c5073bb3ab133929",
+    "RELEASE_NOTES.md": "c514a7b742d1f345bbdde68d673866488f8f1554642f70422acb6d14f036f639",
+    "UPSTREAM_README.md": "c485a74d35a717517602777f9a9f5bbc07a0eba3cb73c4f25b6c28fc61ca8a48",
+    "artefacts/smcubes_artefacts/member_hierarchy.csv": "8329cfaeff3114b40c2f223b019cbcfdef658dcf5057e9c85c14ee413857193d",
+    "artefacts/smcubes_artefacts/member_hierarchy_node.csv": "9b93323e7c47751418815a14297961c7b58b36257a3489c3371d4ba075568171",
+    "artefacts/smcubes_artefacts/subdomain.csv": "52d8add265e04db145dcffbadd7b7f911ef167cce15e01fe450a4d1ee08bb978",
+    "artefacts/smcubes_artefacts/subdomain_enumeration.csv": "4b8075de29282824df59e53efa35a24272c2cd0f63176aae71fce5e395632f8d",
+    "module.json": "ca6c74d0ef0cd65df72ada66eb1d48f547fe8e81c24e6cc6a7ad7f277d85cbed",
+    "prototype_repo_manifest.json": "1b9d23607d45fa770bb536ccaa5d86c29f76422099b59728657e8fe76cff8227"
+  },
+  "source_module_json_sha256": "ca6c74d0ef0cd65df72ada66eb1d48f547fe8e81c24e6cc6a7ad7f277d85cbed"
+}

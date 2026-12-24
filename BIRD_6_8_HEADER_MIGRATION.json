@@ -1,0 +1,64 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "dd132fe3cae2e3f6a69ad50a1cb94de85655d26e",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "rows": 4156,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_HIERARCHY_ID",
+        "MEMBER_ID",
+        "LEVEL_NUMBER",
+        "PARENT_MEMBER_ID",
+        "COMPARATOR",
+        "OPERATOR",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "ID",
+        "MEMBER_HIERARCHY_ID",
+        "MEMBER_ID",
+        "LEVEL_NUMBER",
+        "PARENT_MEMBER_ID",
+        "COMPARATOR",
+        "OPERATOR",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "a7147dc385023257a99c8b5358f9031a3afbf070ed3b427f8ae0b7fbe8459a39",
+      "sha256": "9b93323e7c47751418815a14297961c7b58b36257a3489c3371d4ba075568171"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "rows": 19271,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "MEMBER_ID",
+        "SUBDOMAIN_ID",
+        "VALID_FROM",
+        "VALID_TO",
+        "ORDER_NUMBER"
+      ],
+      "header": [
+        "ID",
+        "MEMBER_ID",
+        "SUBDOMAIN_ID",
+        "ORDER_NUMBER",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "92a3fe961895f4b0b533acdfd87dec512ee8c4bcf2713b3254733f77ad8d7de2",
+      "sha256": "4b8075de29282824df59e53efa35a24272c2cd0f63176aae71fce5e395632f8d"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}

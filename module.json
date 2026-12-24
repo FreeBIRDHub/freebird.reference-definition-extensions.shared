@@ -1,0 +1,208 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers; FINREP input hierarchy amendment recorded on 2026-11-14, applied in v9.7.0 (see FINREP_INPUT_HIERARCHY_AMENDMENT.json).",
+      "rows_expected": 165,
+      "rows_written": 165,
+      "semantic_type": "member_hierarchy",
+      "sha256": "9a6cfb28d4d637528522910d7e1cd8984b7c2be1c74db23e53f7347af37cc115",
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers; FINREP input hierarchy amendment recorded on 2026-11-14, applied in v9.7.0 (see FINREP_INPUT_HIERARCHY_AMENDMENT.json).",
+      "rows_expected": 4156,
+      "rows_written": 4156,
+      "semantic_type": "member_hierarchy_node",
+      "sha256": "07d46046e966fac0c34bbbe3a10ea140bcbe881c8a507d1c2465278f7dd17cf3",
+      "source_file": "artefacts/smcubes_artefacts/member_hierarchy_node.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 975,
+      "rows_written": 975,
+      "semantic_type": "subdomain",
+      "sha256": "cb87ba397cfde51fda88de937d5fe4de240acbb821e2c758b8d553e4a9ebc171",
+      "source_file": "artefacts/smcubes_artefacts/subdomain.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv",
+      "row_selector": "All rows from the corresponding official ECB export table, projected onto the existing module headers",
+      "rows_expected": 19271,
+      "rows_written": 19271,
+      "semantic_type": "subdomain_enumeration",
+      "sha256": "bdc98de08b8ba532204d775edc3172ab74aac1996f7bf84d547d0ddca20c5bcb",
+      "source_file": "artefacts/smcubes_artefacts/subdomain_enumeration.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "ecc4ff84d2e48744aad49b5d3d3a3aca448c1f5c",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.reference-definition-extensions.shared"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "e115b396e628ace6e6219f99f863f1f0fac8d624",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.reference-definition-extensions.shared"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "ecb_import": {
+    "baseline_commit": "48f4a12cca7c3a74c6b2102075e1863dbaccf8c2",
+    "conversion": "Preserve destination header names and order; copy all source rows and matching field values exactly. Omit source-only columns. Generate missing technical ID values above the maximum for that table in the snapshotted module set. Preserve files absent from the export.",
+    "download_directory": "entities-11_11_2026_9_57_19 AM",
+    "files": {
+      "artefacts/smcubes_artefacts/member_hierarchy.csv": {
+        "added_target_columns": [],
+        "old_rows": 136,
+        "omitted_source_columns": [],
+        "output_sha256": "9a6ffa859573b05b638fbac859494126dde50724f368e479da90a9c258ccce9b",
+        "rows": 164,
+        "source_sha256": "55b5eddeb480f3f89570668bc9a5c81c106ea5a0899a50e6b007cd07bd4ac8e9",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "MEMBER_HIERARCHY_ID",
+          "CODE",
+          "DOMAIN_ID",
+          "NAME",
+          "DESCRIPTION",
+          "IS_MAIN",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/member_hierarchy_node.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "generated_id_range": [
+          54225,
+          58365
+        ],
+        "old_rows": 3700,
+        "omitted_source_columns": [],
+        "output_sha256": "f4942a4e94be1de7256cba6b6be4df1038ec5cedd318cc10e925a9f63e023f84",
+        "rows": 4141,
+        "source_sha256": "ae5bfbeb3284e979f49f7b09a73fe5ca5db407635720c57102c14d4a93a68a71",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "MEMBER_HIERARCHY_ID",
+          "MEMBER_ID",
+          "LEVEL_NUMBER",
+          "PARENT_MEMBER_ID",
+          "COMPARATOR",
+          "OPERATOR",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/subdomain.csv": {
+        "added_target_columns": [],
+        "old_rows": 250,
+        "omitted_source_columns": [],
+        "output_sha256": "52d8add265e04db145dcffbadd7b7f911ef167cce15e01fe450a4d1ee08bb978",
+        "rows": 975,
+        "source_sha256": "7d5901fe9f642d839373c7ff575d0c1b923c68dea853503205e8a6e2089c4a07",
+        "target_header": [
+          "MAINTENANCE_AGENCY_ID",
+          "SUBDOMAIN_ID",
+          "NAME",
+          "DOMAIN_ID",
+          "CODE",
+          "FACET_ID",
+          "DESCRIPTION",
+          "IS_NATURAL",
+          "VALID_FROM",
+          "VALID_TO"
+        ]
+      },
+      "artefacts/smcubes_artefacts/subdomain_enumeration.csv": {
+        "added_target_columns": [
+          "ID"
+        ],
+        "generated_id_range": [
+          28447,
+          47717
+        ],
+        "old_rows": 14221,
+        "omitted_source_columns": [],
+        "output_sha256": "92a3fe961895f4b0b533acdfd87dec512ee8c4bcf2713b3254733f77ad8d7de2",
+        "rows": 19271,
+        "source_sha256": "dc763fda702f5f0f05159cd6ef7c3314e0077601662c2f39a64b3462d22e85a4",
+        "target_header": [
+          "ID",
+          "MAINTENANCE_AGENCY_ID",
+          "MEMBER_ID",
+          "SUBDOMAIN_ID",
+          "VALID_FROM",
+          "VALID_TO",
+          "ORDER_NUMBER"
+        ]
+      }
+    },
+    "imported_on": "2026-11-12",
+    "preserved_files": [],
+    "source": "ECB BIRD export downloaded by the repository owner"
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.reference-definition-extensions.shared",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "finrep_input_hierarchy_amendment": "FINREP_INPUT_HIERARCHY_AMENDMENT.json",
+  "module_id": "freebird.reference-definition-extensions.shared",
+  "module_type": "reference_definition_extensions",
+  "notes": [
+    "Reference hierarchy and subdomain extensions.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.reference-definition-extensions.shared v0.9.8 (518acf9403bf), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: content unchanged; dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "45362e0816bc81e56cfec3ea371de1212bbace5c",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.reference-definition-extensions.shared"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.shared"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}
